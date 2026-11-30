@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Unity window layouts, not Wolfram Language tests
+*.wlt linguist-vendored
